@@ -1,0 +1,132 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+form{
+  background-color: #31373f;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+input ,textarea{
+  border-radius: 10px;
+  background-color: rgb(230, 210, 210);
+  color: rgb(0, 0, 0);
+  justify-content: center;
+  align-items: center;
+  margin-top: 5rem;
+  padding: 1rem ;
+  padding-left: 9em;
+}
+
+::placeholder{
+  color: rgb(78, 78, 78);
+  justify-content: center;
+  align-items: center;
+}
+
+select{
+  border-radius: 10px;
+}
+
+button{
+  
+  border-radius: 40%;
+}
+.textTruncate {
+  overflow:hidden;
+  text-overflow: inherit;
+  max-width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  line-clamp: 5;
+  -webkit-line-clamp: 5;
+  max-height: 120px;
+  line-height: 20px;
+  white-space: normal ;
+  direction: rtl;
+  text-align:center ;
+}
+.textAaa {
+  overflow:auto;
+  max-width: 100%;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  line-clamp: 20;
+  -webkit-line-clamp:20 ;
+  line-height: 20px;
+  white-space: normal ;
+  direction: rtl;
+  text-align: right ;
+}
+/* استایل نوار اسکرول */
+::-webkit-scrollbar {
+  width: 5px; /* عرض نوار اسکرول */
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(220, 53, 70, 0.952); /* رنگ پس‌زمینه نوار اسکرول */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a68ac; /* رنگ نوار اسکرول */
+  border-radius: 100px; /* گوشه‌های گرد */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4d6b; /* رنگ نوار اسکرول در حالت هاور */
+}
+
+.cart-items-count {
+  padding-left: 9px;
+  padding-right: 9px;
+  -webkit-border-radius: px;
+  -moz-border-radius: 9px;
+  border-radius: 9px;
+  font-size: 12px;
+  background: #ff0000;
+  color: #ffffff;
+  padding:0 5px;
+  vertical-align: top;
+  margin-left: 0px;
+}
