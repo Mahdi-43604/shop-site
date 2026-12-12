@@ -29,6 +29,7 @@ const Cart = () => {
             if (res.ok) {
                 alert("سفارش با موفقیت ثبت شد")
                 clearCart()
+                        localStorage.setItem("show_app", "true")
             } else { alert(data.message) }
         } catch (error) {
             console.log("Error:", error.message);
